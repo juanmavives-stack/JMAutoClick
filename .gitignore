@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# ConfuserEx output
+Confused/
+
+# NuGet
+packages/
+*.nupkg
+
+# Local settings
+*.local
